@@ -310,3 +310,42 @@ footer p {
         font-size: 2rem;
     }
 }
+.hero-badge{
+    display:inline-block;
+    background:#F5A623;
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:0.9rem;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:4.5rem;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-tagline{
+    max-width:850px;
+    margin:0 auto 35px;
+    font-size:1.3rem;
+    opacity:0.95;
+}
+
+.hero-highlights{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.highlight{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(4px);
+    padding:12px 18px;
+    border-radius:30px;
+    font-size:0.95rem;
+}
