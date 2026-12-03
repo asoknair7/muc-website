@@ -72,8 +72,10 @@ hero {
     font-size: 4.5rem;
     font-weight: 700;
     line-height: 1.1;
-    margin-bottom: 20px;
-    text-shadow: 0 3px 12px rgba(0,0,0,0.35);
+    margin: 0 auto 25px;
+    text-align: center;
+    width: 100%;
+}
 }
 
 .hero-tagline {
