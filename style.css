@@ -321,13 +321,17 @@ footer p {
 .hero-badge{
     display:inline-block;
     background:#F5A623;
-    color:white;
-    padding:8px 18px;
-    border-radius:30px;
-    font-size:0.9rem;
-    font-weight:600;
-    margin-bottom:20px;
+    color:#ffffff;
+    padding:14px 28px;
+    border-radius:40px;
+    font-size:1.1rem;
+    font-weight:700;
+    letter-spacing:0.5px;
+    margin:0 auto 30px auto;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(245,166,35,0.35);
 }
+
 
 .hero h1{
     font-size:4.5rem;
