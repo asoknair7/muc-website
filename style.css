@@ -219,7 +219,10 @@ hero {
     box-shadow: 0 8px 20px rgba(0,0,0,0.08);
     max-width: 850px;
 }
-
+.step h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+}
 .guide-step strong {
     color: #0056A6;
     font-size: 1.2rem;
@@ -253,21 +256,24 @@ hero {
 
 .steps {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
 }
 
 .step {
     background: white;
-    padding: 30px;
-    border-radius: 16px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
     box-shadow: 0 8px 20px rgba(0,0,0,0.08);
     text-align: center;
 }
 
 .step span {
-    width: 55px;
-    height: 55px;
+     width: 42px;
+    height: 42px;
     border-radius: 50%;
     display: inline-flex;
     justify-content: center;
@@ -358,4 +364,9 @@ footer p {
     padding:12px 18px;
     border-radius:30px;
     font-size:0.95rem;
+}
+@media (max-width: 768px) {
+    .steps {
+        grid-template-columns: 1fr;
+    }
 }
