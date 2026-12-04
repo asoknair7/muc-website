@@ -361,3 +361,9 @@ footer p {
     border-radius:30px;
     font-size:0.95rem;
 }
+.hero {
+    background-image: url('hero.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
