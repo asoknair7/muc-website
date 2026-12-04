@@ -443,3 +443,26 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo {
+    height: 90px;
+    width: auto;
+}
+
+.logo-text h1 {
+    margin: 0;
+    color: #002B5C;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.logo-text p {
+    margin: 4px 0 0;
+    color: #666;
+    font-size: 1rem;
+}
