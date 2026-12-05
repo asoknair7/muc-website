@@ -367,3 +367,14 @@ footer p {
     background-position: center;
     background-repeat: no-repeat;
 }
+.muc-free-service {
+    text-align: center;
+    background: #fff8e8;
+    border: 1px solid #f5d37a;
+    color: #0056A6;
+    font-weight: 600;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin: 0 auto 35px auto;
+    max-width: 900px;
+}
