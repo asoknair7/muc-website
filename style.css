@@ -392,3 +392,27 @@ footer p {
     max-width: 1200px;
     margin: 0 auto;
 }
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.contact-link {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ffffff;
+    border: 1px solid #dbe8f5;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #0056A6;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-link:hover {
+    background: #f5f9ff;
+}
