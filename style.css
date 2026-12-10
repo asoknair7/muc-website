@@ -378,3 +378,17 @@ footer p {
     margin: 0 auto 35px auto;
     max-width: 900px;
 }
+
+.privacy-notice {
+    background: #f5f5f5;
+    color: #666;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.privacy-notice p {
+    max-width: 1200px;
+    margin: 0 auto;
+}
